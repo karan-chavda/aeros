@@ -1,0 +1,9 @@
+services:
+  aeros:
+    build: .
+    ports:
+      - '127.0.0.1:8000:8000'
+    volumes:
+      - aeros-data:/app/data
+volumes:
+  aeros-data:
